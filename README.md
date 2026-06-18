@@ -277,7 +277,7 @@ void main(void) {
 ---
 
 ## 📸 Circuit Diagram
-
+![image alt](https://github.com/manubraj/PIC-Microcontroller-Dual-Motor-Control-with-LCD/blob/6d602f6486cffdbcbf68a82ea574db20558f3499/motorLCD.png)
 
 
 ---
